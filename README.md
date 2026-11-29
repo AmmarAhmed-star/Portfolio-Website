@@ -1,4 +1,4 @@
-# Ammar Ahmed | Python | React | Android Developer
+# Ammar Ahmed | Python | React | Android Developer | Full Stack Developer
 
 > **BCA Graduate • Manipal University Jaipur (2023-2026) • SGPA 8.25**
 > **Web & Mobile Developer • Web Development Intern (3 Months) @ Zidio Development Pvt. Ltd. — LOOP AI Project**
