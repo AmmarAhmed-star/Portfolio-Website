@@ -4,7 +4,7 @@
 > **Web & Mobile Developer • Web Development Intern (3 Months) @ Zidio Development Pvt. Ltd. — LOOP AI Project**
 > **I help businesses, institutes and startups go digital with fast, reliable and scalable websites and apps.**
 
-**Live Portfolio:** https://ammarahmed-star.github.io/Portfolio-/
+**Live Portfolio:** https://ammarahmed-star.github.io/Portfolio-Website/
 
 [Live](https://img.shields.io/badge/Status-LIVE-22D3EE?style=for-the-badge)
 [Projects](https://img.shields.io/badge/Projects-8%20Live-0EA5E9?style=for-the-badge)
