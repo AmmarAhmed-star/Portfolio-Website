@@ -1,5 +1,5 @@
 const DEFAULTS=[
- {title:"LOOP AI",tag:"AI Powered App",desc:"AI-powered app with smart, conversational assistance. Zidio Internship project.",github:"https://github.com/ammarahmed-star/LOOP-AI",demo:"https://ammarahmed-star.github.io/LOOP-AI/"},
+ {title:"LOOP AI",tag:"AI Powered App",desc:"AI-powered app with smart, conversational assistance. Zidio Internship project.",github:"https://github.com/ammarahmed-star.github.oi/ZIDIO-LOOP-Projects",demo:"https://github.com/ammarahmed-star.github.oi/ZIDIO-LOOP-Project"},
  {title:"DSA Visualizer",tag:"Web App",desc:"Visualize DSA concepts with interactive animations.",github:"https://github.com/AmmarAhmed-star/DSA---Visualizer",demo:"https://ammarahmed-star.github.io/DSA---Visualizer/"},
  {title:"CycleCare / PCOS",tag:"Health App",desc:"PCOS care and cycle tracking app with 13 features.",github:"https://github.com/ammarahmed-star/PCOS---Management---Application",demo:"https://ammarahmed-star.github.io/PCOS---Management---Application/"},
  {title:"Android Expense Tracker",tag:"Android",desc:"Track daily expenses easily. Kotlin, Room, MVVM.",github:"https://github.com/ammarahmed-star/Expense-Tracker---Android",demo:"https://ammarahmed-star.github.io/Expense-Tracker---Android/"},
