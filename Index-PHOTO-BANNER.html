@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ammar Ahmed - Web & Mobile Developer</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header"><div class="header-inner"><a class="logo" href="#">AA</a><div><b>Ammar Ahmed</b><small>Web & Mobile Developer</small></div>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">My Work</a><a href="#contact">Contact</a></nav>
+<button class="btn-hire" onclick="openHire()">Hire Me</button></div></header>
+
+<main>
+<section class="banner" onclick="openBanner()"><div class="banner-text"><p class="hello">Hello, I'm</p><h1>Ammar Ahmed</h1><p class="role">Web Developer & Mobile Application Developer</p><p class="sub">I help businesses, institutes and startups go digital with fast, reliable, scalable websites and apps.</p><div class="banner-btns"><a class="btn-purple" href="#work">View My Work</a><button class="btn-teal" onclick="event.stopPropagation();openHire()">Get in Touch</button></div><p class="hint">Click on the banner to view full photo</p></div>
+<div class="banner-card"><img class="banner-photo" src="profile.jpg" alt="Ammar Ahmed - Web and Mobile Developer" onerror="this.style.display='none'"><div class="avatar" style="display:none">AA</div><p><b>Web Application Development</b></p><p><b>Mobile Application Development</b></p><p><b>Business Websites</b></p><p class="small">📞 +91 9403803683 | ✉️ ammarahmed4950@gmail.com</p></div></section>
+
+<div id="bannerModal" class="modal" onclick="closeBanner()"><div class="banner-full"><img class="banner-full-photo" src="profile.jpg" alt="Ammar Ahmed full photo"><h2>Ammar Ahmed</h2><p>Web Developer & Mobile Application Developer</p><p>Web Application Development | Mobile Application Development | Business Websites</p><p>Phone: +91 9403803683 | Email: ammarahmed4950@gmail.com</p><p>LinkedIn: linkedin.com/in/ammar-ahmed-676825422</p><button onclick="closeBanner()">✕ Close</button></div></div>
+
+<section id="about"><h2>About Me</h2><p>Turn Your Ideas into <b>Powerful Digital Solutions</b></p><p>I help businesses, institutes and startups go digital with fast, reliable, scalable websites and apps. From a first website to a complete web and Android product, I focus on clear design, smooth performance and real results.</p><ul><li>✅ Fast & Responsive Design</li><li>✅ Clean Code</li><li>✅ On-Time Delivery</li></ul></section>
+
+<section id="services"><h2>Services</h2><div class="grid">
+<div class="card"><h3>Web Application Development</h3><p>Fast, secure and scalable web apps for your business.</p></div>
+<div class="card"><h3>Mobile Application Development</h3><p>Android apps with smooth performance and modern UI.</p></div>
+<div class="card"><h3>Business Websites</h3><p>Professional websites for shops, coaching, institutes and local business.</p></div></div></section>
+
+<section id="work"><h2>My Work / Projects</h2><p class="muted">Default projects cannot be deleted. Only added projects can be deleted with biometric verification.</p>
+<div id="projectList" class="grid"></div>
+<h3>Add a Project</h3><form id="addForm" onsubmit="addProject(event)">
+<input id="pTitle" placeholder="Project Name e.g. Android Project" required>
+<input id="pTag" placeholder="Tag e.g. Android / Web App" required>
+<input id="pDesc" placeholder="Project Description" required>
+<input id="pGithub" placeholder="GitHub Link (optional)">
+<input id="pDemo" placeholder="Live Demo Link (optional)">
+<button class="btn-purple" type="submit">Add Project</button></form></section>
+
+<section id="hire-banner"><h2>Hire Me — let's build your website or app.</h2><button class="btn-orange" onclick="openHire()">Start Project</button></section>
+
+<section id="contact"><h2>Get in Touch</h2><p>Let's build something great together.</p><div class="grid contact-grid">
+<a class="card" href="https://wa.me/919403803683?text=Hi%20Ammar%2C%20I%20want%20to%20start%20a%20project"><b>WhatsApp Chat</b><span>Chat on WhatsApp</span></a>
+<a class="card" href="mailto:ammarahmed4950@gmail.com"><b>Email</b><span>ammarahmed4950@gmail.com</span></a>
+<a class="card" href="https://www.linkedin.com/in/ammar-ahmed-676825422"><b>LinkedIn</b><span>linkedin.com/in/ammar-ahmed-676825422</span></a>
+<a class="card" href="https://github.com/AmmarAhmed-star/Portfolio-"><b>GitHub / Portfolio</b><span>github.com/AmmarAhmed-star/Portfolio-</span></a>
+<a class="card" href="tel:+919403803683"><b>Phone / Number</b><span>+91 9403803683</span></a></div></section>
+</main>
+
+<div id="hireModal" class="modal"><form class="form" onsubmit="submitHire(event)"><button type="button" class="close" onclick="closeHire()">✕</button>
+<h2>Hire Me - Tell Me About Your Project</h2>
+<input id="hName" placeholder="Full Name *" required>
+<input id="hPhone" placeholder="Phone / WhatsApp Number *" required>
+<input id="hEmail" placeholder="Email (optional)">
+<select id="hType"><option>Website</option><option>Web App</option><option>Android App</option><option>Business Website</option></select>
+<select id="hBudget"><option>Under ₹10,000</option><option>₹10,000 - ₹25,000</option><option>₹25,000 - ₹50,000</option><option>₹50,000+</option><option>Discuss</option></select>
+<textarea id="hMsg" placeholder="Project Details / Message *" required></textarea>
+<button class="btn-orange" type="submit">Send Request</button></form></div>
+
+<footer><p>© 2026 Ammar Ahmed | Web & Mobile Developer | Malegaon, Maharashtra</p></footer>
+<script src="script.js"></script></body></html>
