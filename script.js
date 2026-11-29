@@ -1,11 +1,11 @@
 const DEFAULTS=[
- {title:"LOOP AI",tag:"AI Powered App",desc:"AI-powered app with smart, conversational assistance. Zidio Internship project.",github:"https://github.com/AmmarAhmed-star/LOOP-AI",demo:"https://ammarahmed-star.github.io/LOOP-AI/"},
+ {title:"LOOP AI",tag:"AI Powered App",desc:"AI-powered app with smart, conversational assistance. Zidio Internship project.",github:"https://github.com/ammarahmed-star/LOOP-AI",demo:"https://ammarahmed-star.github.io/LOOP-AI/"},
  {title:"DSA Visualizer",tag:"Web App",desc:"Visualize DSA concepts with interactive animations.",github:"https://github.com/AmmarAhmed-star/DSA---Visualizer",demo:"https://ammarahmed-star.github.io/DSA---Visualizer/"},
- {title:"CycleCare / PCOS",tag:"Health App",desc:"PCOS care and cycle tracking app with 13 features.",github:"https://github.com/AmmarAhmed-star/PCOS---Management---Application",demo:"https://ammarahmed-star.github.io/PCOS---Management---Application/"},
- {title:"Android Expense Tracker",tag:"Android",desc:"Track daily expenses easily. Kotlin, Room, MVVM.",github:"https://github.com/AmmarAhmed-star/Expense-Tracker---Android",demo:"https://ammarahmed-star.github.io/Expense-Tracker---Android/"},
- {title:"Android Notes App",tag:"Android",desc:"Simple notes + To-Do app. Kotlin, Room.",github:"https://github.com/AmmarAhmed-star/Notes---Todo---Android",demo:"https://ammarahmed-star.github.io/Notes---Todo---Android/"},
- {title:"My City Business Finder App",tag:"Local Discovery",desc:"Local business finder for Malegaon - earlier named Malegaon Local.",github:"https://github.com/AmmarAhmed-star/My-City-Business-Finder-App",demo:"https://ammarahmed-star.github.io/My-City-Business-Finder-App/"},
- {title:"JARVIS",tag:"AI Assistant",desc:"Personal AI assistant with voice and pro features.",github:"https://github.com/AmmarAhmed-star/Portfolio-",demo:"https://ammarahmed-star.github.io/Portfolio-/"},
+ {title:"CycleCare / PCOS",tag:"Health App",desc:"PCOS care and cycle tracking app with 13 features.",github:"https://github.com/ammarahmed-star/PCOS---Management---Application",demo:"https://ammarahmed-star.github.io/PCOS---Management---Application/"},
+ {title:"Android Expense Tracker",tag:"Android",desc:"Track daily expenses easily. Kotlin, Room, MVVM.",github:"https://github.com/ammarahmed-star/Expense-Tracker---Android",demo:"https://ammarahmed-star.github.io/Expense-Tracker---Android/"},
+ {title:"Android Notes App",tag:"Android",desc:"Simple notes + To-Do app. Kotlin, Room.",github:"https://github.com/ammarahmed-star/Notes---Todo---Android",demo:"https://ammarahmed-star.github.io/Notes---Todo---Android/"},
+ {title:"My City Business Finder App",tag:"Local Discovery",desc:"My City Business Finder App - earlier named Malegaon Local.",github:"https://github.com/ammarahmed-star/My-City-Business-Finder-App",demo:"https://ammarahmed-star.github.io/My-City-Business-Finder-App/"},
+ {title:"JARVIS",tag:"AI Assistant",desc:"Personal AI assistant with voice and pro features.",github:"https://github.com/ammarahmed-star/Portfolio-",demo:"https://ammarahmed-star.github.io/Portfolio-/"},
  {title:"Mentor Spoken English Academy",tag:"Business Website",desc:"Website, Web App and Android App for Mentor Spoken English Academy.",github:"https://github.com/AmmarAhmed-star/Portfolio-",demo:"https://ammarahmed-star.github.io/Portfolio-/"}
 ];
 function getAdded(){try{return JSON.parse(localStorage.getItem('added_projects')||'[]')}catch(e){return[]}}
