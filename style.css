@@ -9,14 +9,14 @@ a{color:#2563eb}
 .logo{width:38px;height:38px;background:#0f172a;color:#f97316;display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:900;font-size:16px;text-decoration:none;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .header-inner small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#64748b;font-weight:700}
 main{max-width:1080px;margin:auto;padding:16px}
-.banner{display:flex;gap:16px;background:linear-gradient(135deg,#0f172a,#1e1b4b 55%,#4c1d95);color:#fff;border-radius:22px;padding:24px;cursor:pointer;align-items:center;box-shadow:0 12px 30px rgba(76,29,149,.35);border:1px solid rgba(255,255,255,.15)}
-.banner h1{margin:4px 0;font-size:32px;line-height:1.1}
+.banner{display:flex;gap:16px;background:linear-gradient(135deg,#0f172a,#1e1b4b 55%,#4c1d95);color:#fff;border-radius:22px;padding:16px;cursor:pointer;align-items:center;box-shadow:0 12px 30px rgba(76,29,149,.35);border:1px solid rgba(255,255,255,.15)}
+.banner h1{margin:4px 0;font-size:26px;line-height:1.1}
 .hello{margin:0;color:#fbbf24;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
 .role{font-weight:700;margin:8px 0;color:#fff}
 .sub{color:#e2e8f0}
 .banner-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .hint{font-size:12px;color:#cbd5e1}
-.banner-card{background:#fff;color:#0f172a;border-radius:16px;padding:16px;min-width:280px;text-align:center;flex-shrink:0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.banner-card{background:#fff;color:#0f172a;border-radius:16px;padding:16px;min-width:220px;text-align:center;flex-shrink:0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .avatar{width:76px;height:76px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin:auto;overflow:hidden;border:3px solid #f97316}
 .avatar img{width:100%;height:100%;object-fit:cover}
 .banner-card .small{font-size:12px;color:#334155;word-break:break-all}
@@ -48,6 +48,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid #a855f7;border-color:#
 footer{text-align:center;padding:16px;color:#475569}
 @media(max-width:640px){.banner{flex-direction:column;align-items:stretch}.banner-card{min-width:0}.header-inner nav{display:none}.banner h1{font-size:26px}}
 
-.banner-photo{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:12px;border:2px solid #f97316}
-.banner-full-photo{width:100%;max-height:420px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:14px}
-@media(max-width:640px){.banner-photo{height:260px}}
+.banner-photo{width:100%;height:150px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:12px;border:2px solid #f97316}
+.banner-full-photo{width:100%;max-height:320px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:14px}
+@media(max-width:640px){.banner-photo{height:170px}}
+
+/* SMALL BANNER - size kam karne ke liye */
+.banner{max-width:980px;margin-left:auto;margin-right:auto}
+.banner-card{padding:12px}
+.banner-card p{margin:4px 0;font-size:13px}
+.banner-card .small{font-size:11px}
