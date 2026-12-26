@@ -1,7 +1,6 @@
 // =================================================
 // Ammar Ahmed Portfolio - script.js
-// Humanized Version - Clean and Simple Code
-// No Emojis
+// Version - Clean and Simple Code
 // GitHub link removed - Only Netlify link is used
 // =================================================
 
