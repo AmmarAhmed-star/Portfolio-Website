@@ -1,8 +1,3 @@
-// =================================================
-// Ammar Ahmed Portfolio - script.js
-// Humanized Version - Clean and Simple Code
-// No Emojis
-// =================================================
 
 // Default projects are empty because projects are already
 // written directly inside index.html.
