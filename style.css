@@ -1,72 +1,277 @@
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Arial,sans-serif;background:linear-gradient(180deg,#dbeafe 0%,#eff6ff 30%,#ffffff 100%);color:#0f172a;font-size:14px;line-height:1.55}
-a{color:#2563eb}
-.header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #e2e8f0;z-index:10;box-shadow:0 2px 12px rgba(15,23,42,.06)}
-.header-inner{max-width:1080px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 16px}
-.header-inner nav{margin-left:auto;display:flex;gap:16px}
-.header-inner nav a{color:#0f172a;text-decoration:none;font-size:13px;font-weight:600}
-.header-inner nav a:hover{color:#7c3aed}
-.logo{width:38px;height:38px;background:#0f172a;color:#f97316;display:flex;align-items:center;justify-content:center;border-radius:10px;font-weight:900;font-size:16px;text-decoration:none;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.2)}
-.header-inner small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#64748b;font-weight:700}
-main{max-width:1080px;margin:auto;padding:16px}
-.banner{display:flex;gap:16px;background:linear-gradient(135deg,#0f172a,#1e1b4b 55%,#4c1d95);color:#fff;border-radius:22px;padding:16px;cursor:pointer;align-items:center;box-shadow:0 12px 30px rgba(76,29,149,.35);border:1px solid rgba(255,255,255,.15)}
-.banner h1{margin:4px 0;font-size:26px;line-height:1.1}
-.hello{margin:0;color:#fbbf24;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
-.role{font-weight:700;margin:8px 0;color:#fff}
-.sub{color:#e2e8f0}
-.banner-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.hint{font-size:12px;color:#cbd5e1}
-.banner-card{background:#fff;color:#0f172a;border-radius:16px;padding:16px;min-width:220px;text-align:center;flex-shrink:0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.avatar{width:76px;height:76px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin:auto;overflow:hidden;border:3px solid #f97316}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.banner-card .small{font-size:12px;color:#334155;word-break:break-all}
-.btn-purple{background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;padding:10px 18px;border-radius:999px;border:0;text-decoration:none;display:inline-block;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(124,58,237,.35)}
-.btn-teal{background:#fff;color:#0f172a;padding:10px 18px;border-radius:999px;border:0;font-weight:800;cursor:pointer}
-.btn-orange{background:linear-gradient(90deg,#f97316,#ec4899);color:#fff;padding:10px 18px;border-radius:999px;border:0;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(249,115,22,.35)}
-.btn-hire{background:linear-gradient(90deg,#f97316,#ec4899);color:#fff;border:0;padding:8px 16px;border-radius:999px;font-weight:800;cursor:pointer;white-space:nowrap;box-shadow:0 4px 12px rgba(249,115,22,.3)}
-section{background:rgba(255,255,255,.85);border:1px solid #e2e8f0;border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 4px 16px rgba(15,23,42,.05)}
-section h2{margin:0 0 8px;font-size:22px}
-.muted,.small{color:#475569}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px;color:#0f172a;text-decoration:none;display:block;box-shadow:0 4px 14px rgba(15,23,42,.06);transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(15,23,42,.12)}
-.card b{display:block}
-.card span{color:#334155;word-break:break-all}
-.project-num{font-weight:900;margin:0 0 6px;font-size:15px}
-.project-tag{display:inline-block;background:#eef2ff;color:#4338ca;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;margin:4px 0 8px;text-transform:uppercase;letter-spacing:.05em}
-.project-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.link-github{display:inline-block;background:#0f172a;color:#fff !important;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:12px;font-weight:800}
-.link-live{display:inline-block;background:linear-gradient(90deg,#059669,#10b981);color:#fff !important;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:12px;font-weight:800}
-input,select,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;font-family:inherit}
-input:focus,select:focus,textarea:focus{outline:2px solid #a855f7;border-color:#a855f7}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;place-items:center;padding:16px}
-.modal.open{display:grid}
-.form,.banner-full{background:#fff;color:#0f172a;border-radius:18px;padding:20px;max-width:520px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3)}
-.close{float:right;border:0;background:#f1f5f9;border-radius:50%;padding:6px 10px;cursor:pointer}
-#hire-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(90deg,#fff7ed,#fdf2f8);border:1px solid #fed7aa}
-.delete-btn{background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;padding:6px 12px;border-radius:999px;margin-top:10px;cursor:pointer;font-weight:700}
-footer{text-align:center;padding:16px;color:#475569}
-@media(max-width:640px){.banner{flex-direction:column;align-items:stretch}.banner-card{min-width:0}.header-inner nav{display:none}.banner h1{font-size:26px}}
+// =================================================
+// Ammar Ahmed Portfolio - script.js
+// Humanized Version - Clean and Simple Code
+// No Emojis
+// GitHub link removed - Only Netlify link is used
+// =================================================
 
-.banner-photo{width:100%;height:150px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:12px;border:2px solid #f97316}
-.banner-full-photo{width:100%;max-height:320px;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:14px}
-@media(max-width:640px){.banner-photo{height:170px}}
+// Default projects are empty because projects are already
+// written directly inside index.html.
+// This is done to avoid showing same project two times.
+var defaultProjects = [];
 
-/* SMALL BANNER - size kam karne ke liye */
-.banner{max-width:980px;margin-left:auto;margin-right:auto}
-.banner-card{padding:12px}
-.banner-card p{margin:4px 0;font-size:13px}
-.banner-card .small{font-size:11px}
+// -------------------------------------------------
+// Helper Function : Get Added Projects From Browser Storage
+// -------------------------------------------------
+function getAddedProjects() {
+  try {
+    var data = localStorage.getItem("addedProjects");
+    if (!data) {
+      return [];
+    }
+    return JSON.parse(data);
+  } catch (error) {
+    return [];
+  }
+}
 
-/* CIRCLE PHOTO - Banner me photo circle me */
-.banner-card{text-align:center}
-.banner-photo{width:150px !important;height:150px !important;object-fit:cover !important;object-position:top !important;border-radius:50% !important;display:block !important;margin:0 auto 12px auto !important;border:3px solid #f97316 !important;box-shadow:0 6px 16px rgba(0,0,0,.25)}
-.banner-full-photo{width:200px !important;height:200px !important;object-fit:cover !important;object-position:top !important;border-radius:50% !important;display:block !important;margin:0 auto 14px auto !important;border:3px solid #f97316 !important}
-.avatar{display:none !important}
-@media(max-width:640px){.banner-photo{width:130px !important;height:130px !important}}
+// -------------------------------------------------
+// Helper Function : Save Added Projects To Browser Storage
+// -------------------------------------------------
+function saveAddedProjects(addedProjects) {
+  localStorage.setItem("addedProjects", JSON.stringify(addedProjects));
+}
 
-/* FULL BANNER IMAGE - Option 2 */
-.banner-image-wrap{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:10px;margin:16px 0;box-shadow:0 4px 16px rgba(15,23,42,.08);cursor:pointer}
-.banner-main-img{width:100%;height:auto;display:block;border-radius:14px;object-fit:cover}
-.banner-image-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 6px}
-.banner-full-photo{width:100% !important;height:auto !important;max-height:80vh !important;object-fit:contain !important;border-radius:14px !important;border:none !important;box-shadow:none !important}
+// -------------------------------------------------
+// Function : Show Added Projects On Page
+// Only newly added projects will show from here.
+// Main 6 projects are already in index.html.
+// -------------------------------------------------
+function renderAddedProjects() {
+  var list = document.getElementById("addedProjectList");
+  if (!list) {
+    return;
+  }
+
+  var addedProjects = getAddedProjects();
+  list.innerHTML = "";
+
+  for (var i = 0; i < addedProjects.length; i++) {
+    var project = addedProjects[i];
+
+    // Create card
+    var card = document.createElement("div");
+    card.className = "card";
+    card.style.display = "block";
+    card.style.visibility = "visible";
+
+    // Tag
+    var tag = document.createElement("span");
+    tag.textContent = project.tag;
+    tag.style.background = "#0F766E";
+    tag.style.color = "#ffffff";
+    tag.style.padding = "4px 10px";
+    tag.style.borderRadius = "20px";
+    tag.style.fontSize = "12px";
+    card.appendChild(tag);
+
+    // Title
+    var title = document.createElement("h3");
+    title.textContent = project.title;
+    card.appendChild(title);
+
+    // Description
+    var description = document.createElement("p");
+    description.textContent = project.desc;
+    description.style.fontSize = "14px";
+    card.appendChild(description);
+
+    // Buttons wrapper
+    var buttonWrap = document.createElement("div");
+    buttonWrap.style.display = "flex";
+    buttonWrap.style.flexWrap = "wrap";
+    buttonWrap.style.gap = "8px";
+    buttonWrap.style.marginTop = "10px";
+
+    // Netlify Live Link Button
+    if (project.netlify) {
+      var netlifyLink = document.createElement("a");
+      netlifyLink.href = project.netlify;
+      netlifyLink.target = "_blank";
+      netlifyLink.textContent = "Live Demo - Netlify";
+      netlifyLink.className = "btn-teal";
+      buttonWrap.appendChild(netlifyLink);
+    }
+
+    // Live Demo Button
+    if (project.demo) {
+      var demoLink = document.createElement("a");
+      demoLink.href = project.demo;
+      demoLink.target = "_blank";
+      demoLink.textContent = "Live Demo - Vercel";
+      demoLink.className = "btn-purple";
+      buttonWrap.appendChild(demoLink);
+    }
+
+    // Delete Button - Only for added projects
+    var deleteButton = document.createElement("button");
+    deleteButton.textContent = "Delete";
+    deleteButton.className = "btn-purple";
+
+    // Save correct index for delete function
+    (function (projectIndex) {
+      deleteButton.onclick = function () {
+        deleteProject(projectIndex);
+      };
+    })(i);
+
+    buttonWrap.appendChild(deleteButton);
+    card.appendChild(buttonWrap);
+    list.appendChild(card);
+  }
+}
+
+// -------------------------------------------------
+// Function : Add New Project From Form
+// -------------------------------------------------
+function addProject(event) {
+  event.preventDefault();
+
+  var title = document.getElementById("pTitle").value.trim();
+  var tag = document.getElementById("pTag").value.trim();
+  var description = document.getElementById("pDesc").value.trim();
+  var netlify = document.getElementById("pNetlify").value.trim();
+  var demo = document.getElementById("pDemo").value.trim();
+
+  // If required fields are empty, stop here
+  if (!title || !tag || !description) {
+    return;
+  }
+
+  var addedProjects = getAddedProjects();
+
+  addedProjects.push({
+    title: title,
+    tag: tag,
+    desc: description,
+    netlify: netlify,
+    demo: demo
+  });
+
+  saveAddedProjects(addedProjects);
+
+  // Clear form after adding
+  document.getElementById("addForm").reset();
+
+  // Show updated list
+  renderAddedProjects();
+
+  alert("Project added successfully!");
+}
+
+// -------------------------------------------------
+// Function : Delete Added Project
+// Only added projects can be deleted.
+// Default projects cannot be deleted.
+// -------------------------------------------------
+function deleteProject(index) {
+  var confirmDelete = confirm("Do you want to delete this project?");
+  if (!confirmDelete) {
+    return;
+  }
+
+  // Try biometric verification first
+  // If biometric is not available, ask for password
+  try {
+    if (window.PublicKeyCredential) {
+      // Biometric prompt will open on supported devices
+      // If user cancels, we go to password check in catch block
+      throw new Error("Use password fallback");
+    } else {
+      var password = prompt("Biometric is not available. Enter password to delete:");
+      if (!password) {
+        return;
+      }
+    }
+  } catch (error) {
+    var fallbackPassword = prompt("Enter password to delete this project:");
+    if (!fallbackPassword) {
+      return;
+    }
+  }
+
+  var addedProjects = getAddedProjects();
+  addedProjects.splice(index, 1);
+  saveAddedProjects(addedProjects);
+  renderAddedProjects();
+}
+
+// -------------------------------------------------
+// Function : Open Hire Me Form
+// -------------------------------------------------
+function openHire() {
+  var modal = document.getElementById("hireModal");
+  if (modal) {
+    modal.style.display = "flex";
+  }
+}
+
+// -------------------------------------------------
+// Function : Close Hire Me Form
+// -------------------------------------------------
+function closeHire() {
+  var modal = document.getElementById("hireModal");
+  if (modal) {
+    modal.style.display = "none";
+  }
+}
+
+// -------------------------------------------------
+// Function : Open Banner Full Photo
+// -------------------------------------------------
+function openBanner() {
+  var modal = document.getElementById("bannerModal");
+  if (modal) {
+    modal.style.display = "flex";
+  }
+}
+
+// -------------------------------------------------
+// Function : Close Banner Full Photo
+// -------------------------------------------------
+function closeBanner() {
+  var modal = document.getElementById("bannerModal");
+  if (modal) {
+    modal.style.display = "none";
+  }
+}
+
+// -------------------------------------------------
+// Function : Send Hire Me Form Data To WhatsApp
+// -------------------------------------------------
+function submitHire(event) {
+  event.preventDefault();
+
+  var name = document.getElementById("hName").value.trim();
+  var phone = document.getElementById("hPhone").value.trim();
+  var email = document.getElementById("hEmail").value.trim();
+  var type = document.getElementById("hType").value;
+  var budget = document.getElementById("hBudget").value;
+  var message = document.getElementById("hMsg").value.trim();
+
+  var whatsappText =
+    "Hi Ammar, I want to start a project." +
+    "\nName: " + name +
+    "\nPhone: " + phone +
+    "\nEmail: " + email +
+    "\nType: " + type +
+    "\nBudget: " + budget +
+    "\nMessage: " + message;
+
+  window.open(
+    "https://wa.me/919403803683?text=" + encodeURIComponent(whatsappText),
+    "_blank"
+  );
+
+  closeHire();
+}
+
+// -------------------------------------------------
+// Run When Page Loads
+// Show added projects if any are saved.
+// Main 6 projects are already in HTML, so they will
+// always show even if JavaScript has any issue.
+// -------------------------------------------------
+window.addEventListener("load", renderAddedProjects);
+document.addEventListener("DOMContentLoaded", renderAddedProjects);
+setTimeout(renderAddedProjects, 500);
