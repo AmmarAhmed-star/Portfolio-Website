@@ -1,6 +1,6 @@
 # Ammar Ahmed — Full Stack Developer
 
-Hi, I am **Ammar Ahmed** — Full Stack Developer from Malegaon, Maharashtra, India.
+Hi, I am **Ammar Ahmed** — Full Stack Developer from Nashik District, Maharashtra, India.
 
 I am looking for a **Full Stack / Frontend Developer** role. I can join within **2 to 3 days**.
 Open to **Mumbai, Pune, Remote**.
