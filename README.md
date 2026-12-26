@@ -28,7 +28,7 @@ I build fast, clean and responsive web apps. Strong in Frontend + Basic Backend.
 
 **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS, Responsive Design
 **Backend:** Node.js, Express.js, REST APIs, Python, Java
-**Database & Tools:** 【entity-MongoDB¦canonical_name=MongoDB】, MySQL, Git, 【entity-GitHub¦canonical_name=GitHub】, VS Code, Vercel, Netlify, Postman
+**Database & Tools:** MongoDB, MySQL, Git, GitHub , VS Code, Vercel, Netlify, Postman
 
 ## Experience
 
@@ -65,7 +65,7 @@ Personal finance app. Add Income / Expense, category, daily and monthly summary,
 ### 5. CycleCare — PCOS Management Application
 Health tracking app for cycle and PCOS tracking. Reminders, health info, simple responsive UI.
 - Live Demo - Netlify: https://pcos-management-application-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.【entity-github¦canonical_name=GitHub】.io/PCOS---Management---Application/
+- GitHub Live: https://ammarahmed-star.GitHub.io/PCOS---Management---Application/
 - GitHub: https://github.com/AmmarAhmed-star/PCOS---Management---Application
 
 ### 6. Portfolio Website
@@ -77,11 +77,11 @@ Responsive portfolio showcasing all projects, skills, internship and contact.
 
 ## Certificates — Sequence Wise
 
-1. **Full-Stack Web Development - Specialization** — 【entity-Coursera¦canonical_name=Coursera】 + University of London | Jul 1, 2026 | ID: VS9XL0JHFPWQ
+1. **Full-Stack Web Development - Specialization** — Coursera + University of London | Jul 1, 2026 | ID: VS9XL0JHFPWQ
 2. **Certificate of Internship - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-65DF90745883
 3. **Certificate of Training - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-836EAA172688
 4. **Certificate of Experience - Web Development Intern** — Zidio Development Pvt. Ltd. | Ref: ZID-EXP-EE40BC5
-5. **AI Skills Passport** — 【entity-EY¦canonical_name=EY】 and 【entity-Microsoft¦canonical_name=Microsoft】
+5. **AI Skills Passport** — EY and Microsoft
 6. **Getting Started with Cloud Computing - Level 1** — Infosys Springboard | Nov 19, 2023
 
 ## How To Run This Portfolio Locally
