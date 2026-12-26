@@ -53,8 +53,8 @@ Local business directory. Search shops, filter by category, Call, WhatsApp, Map.
 ### 3. DSA Visualizer
 Interactive DSA learning tool. Bubble, Selection, Insertion, Merge, Quick Sort, Searching, Stack and Queue with speed control.
 - Live Demo - Netlify: https://dsa-visualizer-ammar.netlify.app/
-- 【entity-GitHub¦canonical_name=GitHub】 Live: https://ammarahmed-star.github.io/DSA---Visualizer/
-- 【entity-GitHub¦canonical_name=GitHub】: https://github.com/AmmarAhmed-star/DSA---Visualizer
+- GitHub Live: https://ammarahmed-star.github.io/DSA---Visualizer/
+- GitHub: https://github.com/AmmarAhmed-star/DSA---Visualizer
 
 ### 4. Expense Tracker
 Personal finance app. Add Income / Expense, category, daily and monthly summary, total balance, history, edit / delete.
@@ -66,7 +66,7 @@ Personal finance app. Add Income / Expense, category, daily and monthly summary,
 Health tracking app for cycle and PCOS tracking. Reminders, health info, simple responsive UI.
 - Live Demo - Netlify: https://pcos-management-application-ammar.netlify.app/
 - GitHub Live: https://ammarahmed-star.【entity-github¦canonical_name=GitHub】.io/PCOS---Management---Application/
-- 【entity-GitHub¦canonical_name=GitHub】: https://github.com/AmmarAhmed-star/PCOS---Management---Application
+- GitHub: https://github.com/AmmarAhmed-star/PCOS---Management---Application
 
 ### 6. Portfolio Website
 Responsive portfolio showcasing all projects, skills, internship and contact.
