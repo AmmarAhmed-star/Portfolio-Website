@@ -1,110 +1,92 @@
-# Ammar Ahmed | Android Developer | Full Stack Developer
+# Ammar Ahmed — Full Stack Developer
 
-> **BCA Graduate • Manipal University Jaipur (2023-2026) • SGPA 8.25**
-> **Web & Mobile Developer • Web Development Intern (3 Months) @ Zidio Development Pvt. Ltd. — LOOP AI Project**
-> **I help businesses, institutes and startups go digital with fast, reliable and scalable websites and apps.**
+Hi, I am **Ammar Ahmed** — Full Stack Developer from Malegaon, Maharashtra, India.
 
-**Live Portfolio:** https://ammarahmed-star.github.io/Portfolio-Website/
+I am looking for a **Full Stack / Frontend Developer** role. I can join within **2 to 3 days**.
+Open to **Mumbai, Pune, Remote**.
 
-[Live](https://img.shields.io/badge/Status-LIVE-22D3EE?style=for-the-badge)
-[Projects](https://img.shields.io/badge/Projects-8%20Live-0EA5E9?style=for-the-badge)
+### Live Portfolio
 
----
-
-## ✨ Portfolio Features
-
-- **Banner** — Click on the banner to view full photo
-- **Services** — Web Application Development, Mobile Application Development, Business Websites
-- **Projects** — Format: `Project Name - 01` (Name first, Number after)
-- **Add Project** — Add your own project, saved in browser (localStorage) — no JSON error
-- **Delete Project** — Only added projects can be deleted, with biometric / device password verification
-- **Hire Me Form** — Name, Phone, Email, Project Type, Budget, Message → Opens WhatsApp with all details
-- **Get in Touch** — WhatsApp, Email, LinkedIn, GitHub, Phone
-
----
-
-## 🚀 Live Projects — 8 Projects
-
-| # | Project | Type | Tech | Live Demo | GitHub |
-|---|---------|------|------|-----------|--------|
-| 1 | **ZIDIO LOOP AI 🤖** | AI + Firebase • Internship | Firebase, Gemini AI, JS | [Live](https://ammarahmed-star.github.io/LOOP-AI/) | [Code](https://github.com/AmmarAhmed-star/LOOP-AI) |
-| 2 | **DSA Visualizer 📊** | DSA Visualizer | JavaScript, DSA | [Live](https://ammarahmed-star.github.io/DSA---Visualizer/) | [Code](https://github.com/AmmarAhmed-star/DSA---Visualizer) |
-| 3 | **CycleCare / PCOS App ❤️** | Health • Wellness | PWA, 13 Features | [Live](https://ammarahmed-star.github.io/PCOS---Management---Application/) | [Code](https://github.com/AmmarAhmed-star/PCOS---Management---Application) |
-| 4 | **Expense Tracker 💰** | Android • Finance | Kotlin, Room, MVVM | [Live](https://ammarahmed-star.github.io/Expense-Tracker---Android/) | [Code](https://github.com/AmmarAhmed-star/Expense-Tracker---Android) |
-| 5 | **Notes + To-Do 📝** | Android • Productivity | Kotlin, Room | [Live](https://ammarahmed-star.github.io/Notes---Todo---Android/) | [Code](https://github.com/AmmarAhmed-star/Notes---Todo---Android) |
-| 6 | **My City Business Finder App 📍** | Local Business Finder | Kotlin, Firebase | [Live](https://ammarahmed-star.github.io/My-City-Business-Finder-App/) | [Code](https://github.com/AmmarAhmed-star/My-City-Business-Finder-App) |
-| 7 | **JARVIS 🤖** | Personal AI Assistant | Voice, Offline APK | [Live](https://ammarahmed-star.github.io/Portfolio-/) | [Code](https://github.com/AmmarAhmed-star/Portfolio-) |
-| 8 | **Mentor Spoken English Academy 🎓** | Institute Platform | Website, Web App, Android App | [Live](https://ammarahmed-star.github.io/Portfolio-/) | [Code](https://github.com/AmmarAhmed-star/Portfolio-) |
-
----
-
-## 🛠️ Skills
-
-**Languages:** Python, JavaScript, Java, Kotlin, HTML, CSS, SQL  
-**Frontend:** React, Android Views, Material Design  
-**Backend & Tools:** Firebase, Room DB, MVVM, Git, GitHub, GitHub Pages  
-**Focus:** Clean UI + Real Functionality + Live Code
-
-**Portfolio Tech:** HTML, CSS, JavaScript, LocalStorage for Add Project & Hire Requests, WebAuthn / Biometric for Delete Verification
-
----
-
-## 🎓 Education
-
-| Course | College | Year | Score |
-|--------|---------|------|-------|
-| **BCA** | Manipal University Jaipur | 2023-2026 | **SGPA 8.25** |
-| **MCA** | Pursuing | — | — |
-
-**Internship:** Zidio Development Pvt. Ltd. — Web Development Intern (3 Months) | LOOP AI Project
-
----
-
-## 📁 Repo Structure
-
-```
-Portfolio-/
-├── index.html   → Single-file Portfolio (All CSS + JS inside, Card Layout, Hire Me Form, Add/Delete Project)
-├── profile.jpg  → Profile photo / Banner
-└── README.md    → This file (Merged)
-```
-
-> Note: Single-file version. No separate `style.css` or `script.js` needed. CSS and JS are inside `index.html`, so GitHub Pages always loads design correctly.
-
----
-
-## 💼 Hire Me
-
-Click **Hire Me** on the site → Fill the form:
-
-- Full Name *
-- Phone / WhatsApp Number *
-- Email (optional)
-- Project Type — Website / Web App / Android App / Business Website
-- Budget — Under ₹10,000 / ₹10,000-₹25,000 / ₹25,000-₹50,000 / ₹50,000+ / Discuss
-- Project Details / Message *
-
-→ **Send Request** → WhatsApp opens with all your details.
-
----
-
-## 🚀 How to Run Locally
-
-1. Download `index.html`
-2. Double-click to open in browser
-3. Done — no server needed
-
----
-
-## 📬 Contact
-
-- **WhatsApp:** [+91 9403803683](https://wa.me/919403803683?text=Hi%20Ammar%2C%20I%20want%20to%20start%20a%20project)
-- **Email:** ammarahmed4950@gmail.com
+- **Main Portfolio (Vercel):** https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
+- **Backup Portfolio (Netlify):** https://ammar-ahmed-portfolio-websit.netlify.app/
+- **【entity-GitHub¦canonical_name=GitHub】 Pages:** https://ammarahmed-star.github.io/Portfolio-Website/
+- **【entity-GitHub¦canonical_name=GitHub】 Profile:** https://github.com/AmmarAhmed-star
 - **LinkedIn:** https://www.linkedin.com/in/ammar-ahmed-676825422
-- **GitHub:** [@AmmarAhmed-star](https://github.com/AmmarAhmed-star)
-- **Portfolio Live:** https://ammarahmed-star.github.io/Portfolio-/
-- **Location:** Malegaon, Maharashtra, India
+- **Email:** ammarahmed4950@gmail.com
+- **Phone:** +91 9403803683
 
 ---
 
-© 2026 Ammar Ahmed — Built with ❤️ — Malegaon, Maharashtra
+## About Me
+
+BCA Graduate (SGPA 8.25) and MCA Pursuing at Manipal University Jaipur.
+Web Developer Intern at Zidio Development (Jun - Aug 2026).
+
+I build fast, clean and responsive web apps. Strong in Frontend + Basic Backend.
+
+## Skills
+
+**Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS, Responsive Design
+**Backend:** Node.js, Express.js, REST APIs, Python, Java
+**Database & Tools:** 【entity-MongoDB¦canonical_name=MongoDB】, MySQL, Git, 【entity-GitHub¦canonical_name=GitHub】, VS Code, Vercel, Netlify, Postman
+
+## Experience
+
+**Web Developer Intern — Zidio Development | Jun 2026 - Aug 2026 | Remote**
+- Built LOOP AI learning web app with team
+- Worked on Login, Dashboard, Courses, Leaderboard, Certificate System
+
+## Projects — All Live
+
+### 1. LOOP AI — AI Learning Web App | Internship Project
+AI-based learning web app. Login, Courses, Leaderboard, Certificate System, Dashboard.
+- Live Demo - Netlify: https://agent-6b2f74c30edb369--zidio-loop-projects-ammar.netlify.app/
+- GitHub Live: https://ammarahmed-star.github.io/ZIDIO-LOOP-Projects/
+- GitHub: https://github.com/AmmarAhmed-star
+
+### 2. My City Business Finder App
+Local business directory. Search shops, filter by category, Call, WhatsApp, Map.
+- Live Demo - Netlify: https://my-city-business-finder-app-ammar.netlify.app/
+- GitHub Live: https://ammarahmed-star.github.io/My-City-Business-Finder-App/
+- GitHub: https://github.com/AmmarAhmed-star/My-City-Business-Finder-App
+
+### 3. DSA Visualizer
+Interactive DSA learning tool. Bubble, Selection, Insertion, Merge, Quick Sort, Searching, Stack and Queue with speed control.
+- Live Demo - Netlify: https://dsa-visualizer-ammar.netlify.app/
+- 【entity-GitHub¦canonical_name=GitHub】 Live: https://ammarahmed-star.github.io/DSA---Visualizer/
+- 【entity-GitHub¦canonical_name=GitHub】: https://github.com/AmmarAhmed-star/DSA---Visualizer
+
+### 4. Expense Tracker
+Personal finance app. Add Income / Expense, category, daily and monthly summary, total balance, history, edit / delete.
+- Live Demo - Netlify: https://android-expense-tracker-ammar.netlify.app/
+- GitHub Live: https://ammarahmed-star.github.io/Android-Expense-Tracker/
+- GitHub: https://github.com/AmmarAhmed-star/Android-Expense-Tracker
+
+### 5. CycleCare — PCOS Management Application
+Health tracking app for cycle and PCOS tracking. Reminders, health info, simple responsive UI.
+- Live Demo - Netlify: https://pcos-management-application-ammar.netlify.app/
+- GitHub Live: https://ammarahmed-star.【entity-github¦canonical_name=GitHub】.io/PCOS---Management---Application/
+- 【entity-GitHub¦canonical_name=GitHub】: https://github.com/AmmarAhmed-star/PCOS---Management---Application
+
+### 6. Portfolio Website
+Responsive portfolio showcasing all projects, skills, internship and contact.
+- Live Demo - Vercel: https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
+- Live Demo - Netlify: https://ammar-ahmed-portfolio-websit.netlify.app/
+- GitHub Live: https://ammarahmed-star.github.io/Portfolio-Website/
+- GitHub: https://github.com/AmmarAhmed-star/Portfolio-Website
+
+## Certificates — Sequence Wise
+
+1. **Full-Stack Web Development - Specialization** — 【entity-Coursera¦canonical_name=Coursera】 + University of London | Jul 1, 2026 | ID: VS9XL0JHFPWQ
+2. **Certificate of Internship - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-65DF90745883
+3. **Certificate of Training - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-836EAA172688
+4. **Certificate of Experience - Web Development Intern** — Zidio Development Pvt. Ltd. | Ref: ZID-EXP-EE40BC5
+5. **AI Skills Passport** — 【entity-EY¦canonical_name=EY】 and 【entity-Microsoft¦canonical_name=Microsoft】
+6. **Getting Started with Cloud Computing - Level 1** — Infosys Springboard | Nov 19, 2023
+
+## How To Run This Portfolio Locally
+
+```bash
+git clone https://github.com/AmmarAhmed-star/Portfolio-Website.git
+cd Portfolio-Website
+# Open index.html in browser
