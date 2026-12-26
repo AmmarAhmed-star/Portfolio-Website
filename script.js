@@ -1,7 +1,8 @@
 // =================================================
 // Ammar Ahmed Portfolio - script.js
-// Version - Clean and Simple Code
-// Both GitHub and Netlify links are linked
+// Humanized Version - Clean and Simple Code
+// No Emojis
+// GitHub link removed - Only Netlify link is used
 // =================================================
 
 // Default projects are empty because projects are already
@@ -102,16 +103,6 @@ function renderAddedProjects() {
       buttonWrap.appendChild(demoLink);
     }
 
-    // 【entity-GitHub¦canonical_name=GitHub】 Button
-    if (project.【entity-github¦canonical_name=GitHub】) {
-      var githubLink = document.createElement("a");
-      githubLink.href = project.【entity-github¦canonical_name=GitHub】;
-      githubLink.target = "_blank";
-      githubLink.textContent = "【entity-GitHub¦canonical_name=GitHub】";
-      githubLink.className = "btn-orange";
-      buttonWrap.appendChild(githubLink);
-    }
-
     // Delete Button - Only for added projects
     var deleteButton = document.createElement("button");
     deleteButton.textContent = "Delete";
@@ -140,7 +131,6 @@ function addProject(event) {
   var tag = document.getElementById("pTag").value.trim();
   var description = document.getElementById("pDesc").value.trim();
   var netlify = document.getElementById("pNetlify").value.trim();
-  var github = document.getElementById("pGithub").value.trim();
   var demo = document.getElementById("pDemo").value.trim();
 
   // If required fields are empty, stop here
@@ -155,7 +145,6 @@ function addProject(event) {
     tag: tag,
     desc: description,
     netlify: netlify,
-    github: github,
     demo: demo
   });
 
