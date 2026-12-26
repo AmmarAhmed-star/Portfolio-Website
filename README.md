@@ -9,8 +9,8 @@ Open to **Mumbai, Pune, Remote**.
 
 - **Main Portfolio (Vercel):** https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
 - **Backup Portfolio (Netlify):** https://ammar-ahmed-portfolio-websit.netlify.app/
-- **【entity-GitHub¦canonical_name=GitHub】 Pages:** https://ammarahmed-star.github.io/Portfolio-Website/
-- **【entity-GitHub¦canonical_name=GitHub】 Profile:** https://github.com/AmmarAhmed-star
+- **GitHub Pages:** https://ammarahmed-star.github.io/Portfolio-Website/
+- **GitHub Profile:** https://github.com/AmmarAhmed-star
 - **LinkedIn:** https://www.linkedin.com/in/ammar-ahmed-676825422
 - **Email:** ammarahmed4950@gmail.com
 - **Phone:** +91 9403803683
