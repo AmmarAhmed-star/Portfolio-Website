@@ -90,13 +90,6 @@ function openHire(){
 function closeHire(){
   document.getElementById("hireModal").style.display = "none";
 }
-function openBanner(){
-  document.getElementById("bannerModal").style.display = "flex";
-}
-function closeBanner(){
-  document.getElementById("bannerModal").style.display = "none";
-}
-
 function submitHire(e){
   e.preventDefault();
   var n = document.getElementById("hName").value.trim();
