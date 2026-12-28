@@ -30,7 +30,7 @@ I am open to Frontend / React and Junior Full Stack roles in Mumbai, Pune and Re
 
 | Project | Description |
 |---|---|
-| LOOP | Multi-tenant AI customer feedback platform built during my internship in a team of 3 |
+| Zidio LOOP | Multi-tenant AI customer feedback platform built during my internship in a team of 3 |
 | My City Business Finder App | Local business directory with search, category filter, call, WhatsApp and map |
 | DSA Visualizer | Animated sorting, searching, stack and queue visualizations with speed control |
 | Expense Tracker | Personal finance web app with categories, summaries and Local Storage |
