@@ -20,7 +20,7 @@ I am open to Frontend / React and Junior Full Stack roles in Mumbai, Pune or Rem
 - **Home:** name, headline and quick links to my work and contact details
 - **About:** short introduction and availability
 - **Skills:** frontend, backend basics, database and storage, tools and hosting
-- **Experience and Education:** Web Developer Intern at Zidio Development, MCA and BCA
+- **Experience and Education:** Web Developer Intern at Zidio Development, BCA And MCA
 - **Projects:** 6 live projects with Live Demo and GitHub links
 - **Certificates:** Coursera Full Stack specialization, Zidio internship, training and experience certificates, and more
 - **Contact:** email, phone, LinkedIn, GitHub and portfolio links
