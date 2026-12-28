@@ -1,92 +1,85 @@
-# Ammar Ahmed — Full Stack Developer
+# Ammar Ahmed | Portfolio Website
 
-Hi, I am **Ammar Ahmed** — Full Stack Developer from Nashik District, Maharashtra, India.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
 
-I am looking for a **Full Stack / Frontend Developer** role. I can join within **2 to 3 days**.
-Open to **Mumbai, Pune, Remote**.
+A fast, responsive personal portfolio showcasing my projects, skills, internship experience and certificates.
 
-### Live Portfolio
-
-- **Main Portfolio (Vercel):** https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
-- **Backup Portfolio (Netlify):** https://ammar-ahmed-portfolio-websit.netlify.app/
-- **GitHub Pages:** https://ammarahmed-star.github.io/Portfolio-Website/
-- **GitHub Profile:** https://github.com/AmmarAhmed-star
-- **LinkedIn:** https://www.linkedin.com/in/ammar-ahmed-676825422
-- **Email:** ammarahmed4950@gmail.com
-- **Phone:** +91 9403803683
-
----
+**Live site:** https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
 
 ## About Me
 
-BCA Graduate (SGPA 8.25) and MCA Pursuing at Manipal University Jaipur.
-Web Developer Intern at Zidio Development (Jun - Aug 2026).
+React Developer (fresher) with a BCA (SGPA 8.25), currently pursuing MCA at Manipal University Jaipur. I build clean, responsive web apps with React, JavaScript, HTML and CSS, and completed a Web Development internship at Zidio Development.
 
-I build fast, clean and responsive web apps. Strong in Frontend + Basic Backend.
+I am open to Frontend / React and Junior Full Stack roles in Mumbai, Pune and Remote, and I can join within 2 to 3 days.
 
-## Skills
+## Sections
 
-**Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS, Responsive Design
-**Backend:** Node.js, Express.js, REST APIs, Python, Java
-**Database & Tools:** MongoDB, MySQL, Git, GitHub , VS Code, Vercel, Netlify, Postman
+- **Home:** name, headline and quick links to my work and contact details
+- **About:** short introduction and availability
+- **Skills:** frontend, backend basics, database and storage, tools and hosting
+- **Experience and Education:** Web Developer Intern at Zidio Development, MCA and BCA
+- **Projects:** 6 live projects with Live Demo and GitHub links
+- **Certificates:** Coursera Full Stack specialization, Zidio internship, training and experience certificates, and more
+- **Contact:** email, phone, LinkedIn, GitHub and portfolio links
+- **Download Resume:** one-click resume download
 
-## Experience
+## Projects Featured
 
-**Web Developer Intern — Zidio Development | Jun 2026 - Aug 2026 | Remote**
-- Built LOOP AI learning web app with team
-- Worked on Login, Dashboard, Courses, Leaderboard, Certificate System
+| Project | Description |
+|---|---|
+| LOOP | Multi-tenant AI customer feedback platform built during my internship in a team of 3 |
+| My City Business Finder App | Local business directory with search, category filter, call, WhatsApp and map |
+| DSA Visualizer | Animated sorting, searching, stack and queue visualizations with speed control |
+| Expense Tracker | Personal finance web app with categories, summaries and Local Storage |
+| CycleCare | Cycle and PCOS tracking app with reminders and health information |
+| Portfolio Website | This site |
 
-## Projects — All Live
+## Tech Stack
 
-### 1. LOOP AI — AI Learning Web App | Internship Project
-AI-based learning web app. Login, Courses, Leaderboard, Certificate System, Dashboard.
-- Live Demo - Netlify: https://agent-6b2f74c30edb369--zidio-loop-projects-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.github.io/ZIDIO-LOOP-Projects/
-- GitHub: https://github.com/AmmarAhmed-star
+- **HTML5, CSS3 (Grid and Flexbox), JavaScript:** no frameworks and no build step
+- **Responsive design:** mobile-first layout that adapts from phone to desktop
+- **Hosting:** Vercel
 
-### 2. My City Business Finder App
-Local business directory. Search shops, filter by category, Call, WhatsApp, Map.
-- Live Demo - Netlify: https://my-city-business-finder-app-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.github.io/My-City-Business-Finder-App/
-- GitHub: https://github.com/AmmarAhmed-star/My-City-Business-Finder-App
+## Project Structure
 
-### 3. DSA Visualizer
-Interactive DSA learning tool. Bubble, Selection, Insertion, Merge, Quick Sort, Searching, Stack and Queue with speed control.
-- Live Demo - Netlify: https://dsa-visualizer-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.github.io/DSA---Visualizer/
-- GitHub: https://github.com/AmmarAhmed-star/DSA---Visualizer
+```
+Portfolio-Website/
+├── index.html                      # the whole site (HTML, CSS, JS)
+├── Ammar_Ahmed_Resume.pdf          # resume used by the Download Resume button
+├── certificate-fullstack-coursera.jpg
+├── certificate-internship.jpg
+├── certificate-training.jpg
+├── certificate-experience.jpg
+├── certificate-ai-skills-passport.jpg
+└── certificate-cloud.jpg
+```
 
-### 4. Expense Tracker
-Personal finance app. Add Income / Expense, category, daily and monthly summary, total balance, history, edit / delete.
-- Live Demo - Netlify: https://android-expense-tracker-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.github.io/Android-Expense-Tracker/
-- GitHub: https://github.com/AmmarAhmed-star/Android-Expense-Tracker
-
-### 5. CycleCare — PCOS Management Application
-Health tracking app for cycle and PCOS tracking. Reminders, health info, simple responsive UI.
-- Live Demo - Netlify: https://pcos-management-application-ammar.netlify.app/
-- GitHub Live: https://ammarahmed-star.GitHub.io/PCOS---Management---Application/
-- GitHub: https://github.com/AmmarAhmed-star/PCOS---Management---Application
-
-### 6. Portfolio Website
-Responsive portfolio showcasing all projects, skills, internship and contact.
-- Live Demo - Vercel: https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
-- Live Demo - Netlify: https://ammar-ahmed-portfolio-websit.netlify.app/
-- GitHub Live: https://ammarahmed-star.github.io/Portfolio-Website/
-- GitHub: https://github.com/AmmarAhmed-star/Portfolio-Website
-
-## Certificates — Sequence Wise
-
-1. **Full-Stack Web Development - Specialization** — Coursera + University of London | Jul 1, 2026 | ID: VS9XL0JHFPWQ
-2. **Certificate of Internship - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-65DF90745883
-3. **Certificate of Training - Web Development** — Zidio Development | Jun - Aug 2026 | ID: ZID-V-836EAA172688
-4. **Certificate of Experience - Web Development Intern** — Zidio Development Pvt. Ltd. | Ref: ZID-EXP-EE40BC5
-5. **AI Skills Passport** — EY and Microsoft
-6. **Getting Started with Cloud Computing - Level 1** — Infosys Springboard | Nov 19, 2023
-
-## How To Run This Portfolio Locally
+## Run Locally
 
 ```bash
 git clone https://github.com/AmmarAhmed-star/Portfolio-Website.git
 cd Portfolio-Website
-# Open index.html in browser
+```
+
+Open `index.html` in your browser, or serve it with any static server:
+
+```bash
+npx serve .
+```
+
+## Deploy
+
+The site is a static page, so it deploys as is. Import the repository on [Vercel](https://vercel.com) and deploy with the default settings. No build command is needed.
+
+## Contact
+
+**Ammar Ahmed** | Malegaon, Maharashtra, India
+
+- Email: ammarahmed4950@gmail.com
+- Phone: +91 9403803683
+- LinkedIn: https://linkedin.com/in/ammar-ahmed-676825422
+- GitHub: https://github.com/AmmarAhmed-star
+- Portfolio: https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
