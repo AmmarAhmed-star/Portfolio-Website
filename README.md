@@ -4,12 +4,12 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
-![GitHub Live](https://github.com/AmmarAhmed-star/Portfolio-Website)
+)
 
 A fast, responsive personal portfolio showcasing my projects, skills, internship experience and certificates.
 
 **Live site:** https://ammar-ahmed-portfolio-website-nmm9.vercel.app/
-
+**GitHub Live:**(https://github.com/AmmarAhmed-star/Portfolio-Website
 ## About Me
 
 React Developer (fresher) with a BCA (SGPA 8.25), currently pursuing MCA at Manipal University Jaipur. I build clean, responsive web apps with React, JavaScript, HTML and CSS, and completed a Web Development internship at Zidio Development.
