@@ -13,7 +13,7 @@ A fast, responsive personal portfolio showcasing my projects, skills, internship
 
 React Developer (fresher) with a BCA (SGPA 8.25), currently pursuing MCA at Manipal University Jaipur. I build clean, responsive web apps with React, JavaScript, HTML and CSS, and completed a Web Development internship at Zidio Development.
 
-I am open to Frontend / React and Junior Full Stack roles in Mumbai, Pune and Remote, and I can join within 2 to 3 days.
+I am open to Frontend / React and Junior Full Stack roles in Mumbai, Pune and Remote, and Available to Join Immediately.
 
 ## Sections
 
